@@ -8,6 +8,38 @@
     <script src="js/script.js" defer></script>
 </head>
 <body>
-    <h1>Замовлення інтернет-магазину</h1>
+    <header>
+        <h1>Замовлення інтернет-магазину</h1>
+        <p>Сторінка імітує надходження замовлень: дані генеруються випадково
+           і додаються в таблицю новими рядками.</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <label for="interval">Інтервал появи рядків, с:</label>
+            <input type="number" id="interval" min="1" max="10" step="1" value="2">
+            <button type="button" id="start">Старт</button>
+            <button type="button" id="stop" disabled>Стоп</button>
+            <p id="status">Вкажіть інтервал і натисніть «Старт».</p>
+        </section>
+
+        <table id="orders">
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Товар</th>
+                    <th>Кількість</th>
+                    <th>Ціна, грн</th>
+                    <th>Сума, грн</th>
+                </tr>
+            </thead>
+            <tbody id="orders-body">
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>Лабораторна робота №3, варіант 4</p>
+    </footer>
 </body>
 </html>

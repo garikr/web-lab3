@@ -1,0 +1,142 @@
+body {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #0f1420;
+    color: #e6e9ef;
+}
+
+h1 {
+    padding-left: 12px;
+    border-left: 6px solid #ffb703;
+}
+
+header p,
+footer {
+    color: #8a93a8;
+}
+
+footer {
+    margin-top: 24px;
+    border-top: 1px solid #2a3550;
+    font-size: 14px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    background-color: #1a2133;
+    border: 1px solid #2a3550;
+    border-radius: 12px;
+}
+
+.controls input {
+    width: 60px;
+    padding: 4px 8px;
+    background-color: #0f1420;
+    color: #e6e9ef;
+    border: 1px solid #2a3550;
+    border-radius: 6px;
+}
+
+button {
+    padding: 6px 20px;
+    border: none;
+    border-radius: 999px;
+    font-weight: bold;
+    color: #0f1420;
+    cursor: pointer;
+}
+
+#start {
+    background-color: #2ec27e;
+}
+
+#stop {
+    background-color: #e5484d;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#status {
+    flex-basis: 100%;
+    margin: 0;
+    font-style: italic;
+    color: #8a93a8;
+}
+
+/* таблиця із заокругленими кутами */
+#orders {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#orders th,
+#orders td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #2a3550;
+}
+
+/* заголовки таблиці */
+#orders thead tr {
+    background: linear-gradient(90deg, #ff7a18, #ffb703);
+    color: #0f1420;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+/* непарні рядки */
+#orders tbody tr:nth-child(odd) {
+    background-color: #151b2b;
+}
+
+/* парні рядки*/
+#orders tbody tr:nth-child(even) {
+    background-color: #1d2538;
+}
+
+#orders tbody tr:hover {
+    background-color: #2a3550;
+}
+
+#orders td:nth-child(n+3) {
+    text-align: right;
+}
+
+/* Сума виділена кольором */
+#orders td:last-child {
+    color: #ffb703;
+    font-weight: bold;
+}
+
+/* анімація нового рядка */
+@keyframes row-in {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#orders tbody tr {
+    animation: row-in 0.5s ease-out;
+}
